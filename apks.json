@@ -1,0 +1,41 @@
+{
+  "repo": "https://github.com/miskrdires1-ctrl/school-apks",
+  "generatedAt": "2026-12-19T22:05:51.847Z",
+  "releases": [
+    {
+      "tag": "studentcore-v2.2.1",
+      "name": "StudentCore / QR Attendance Manager — early builds (v1.0 – v2.2.1, Sep–Oct 2026)",
+      "url": "https://github.com/miskrdires1-ctrl/school-apks/releases/tag/studentcore-v2.2.1",
+      "body": "Early StudentCore builds (originally launched as QR Attendance Manager / SiliconLabs). Package `com.example.qrattendancemanager`. Includes v1.0, v2.1 (two builds) and three v2.2.1 \"Warka\" builds.",
+      "assets": []
+    },
+    {
+      "tag": "warka-academy-v2.2.5",
+      "name": "Warka Academy — builds v1.1.0 – v2.2.5 (Oct 2026)",
+      "url": "https://github.com/miskrdires1-ctrl/school-apks/releases/tag/warka-academy-v2.2.5",
+      "body": "Warka Academy attendance app builds. Package `com.example.qrattendancemanager` (older versions). Note: the 78 MB `Warka.apk` dated 2026-10-06 is corrupt (invalid ZIP) and is not published.",
+      "assets": []
+    },
+    {
+      "tag": "yms-academy-v2.8",
+      "name": "YMS Academy — builds v2.3 – v2.8 (Oct–Dec 2026), incl. Kidane, Asrat & Tibebu campuses",
+      "url": "https://github.com/miskrdires1-ctrl/school-apks/releases/tag/yms-academy-v2.8",
+      "body": "YMS Academy attendance app builds, from the earliest 2.2.1 build labeled \"YMS Academy\" through the per-campus v2.8 builds (Kidane, Asrat, Tibebu). Packages: `com.example.qrattendancemanager` (2.2.1–2.4), `com.yms.academy` (2.5, Asrat), `com.yms.academy.yms1` (Kidane), `com.yms.academy.yms2` (Tibebu), `com.ymsacademy.attendance` (2.3.0).",
+      "assets": []
+    },
+    {
+      "tag": "soa-campuses-v2.8",
+      "name": "SOA campuses & Sena Yerosen Academy — v2.8 (Dec 2026)",
+      "url": "https://github.com/miskrdires1-ctrl/school-apks/releases/tag/soa-campuses-v2.8",
+      "body": "Per-branch v2.8 delivery builds for the SOA campuses (each with its own application ID so branches install side by side) plus Sena Yerosen Academy.",
+      "assets": []
+    },
+    {
+      "tag": "schoollink-v2.7.0",
+      "name": "SchoolLink — Android releases v1.1.0 – v2.7.0 (Nov–Dec 2026)",
+      "url": "https://github.com/miskrdires1-ctrl/school-apks/releases/tag/schoollink-v2.7.0",
+      "body": "SchoolLink staff app release APKs, package `com.schoollink.commbook`, versionCode 2–21. Every build produced between 2026-11-17 and 2026-12-02. Note: no 2.3.0 build exists (versionCode 17 was skipped).",
+      "assets": []
+    }
+  ]
+}
